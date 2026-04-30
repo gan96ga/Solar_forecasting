@@ -28,17 +28,6 @@ logger.success("Data loaded")
 df = feature_engineering(df)
 logger.success('Featuren engineering done')
 
-if not os.path.exists('plots'):
-    os.makedirs('plots')
-
-daily_plot(df)
-correlation(df)
-heat_power_gen(df)
-dayahead_pred(df)
-inverter_ineff(df)
-
-
-
 
 X = df[[
     'AMBIENT_TEMPERATURE', 'MODULE_TEMPERATURE', 'IRRADIATION', 
